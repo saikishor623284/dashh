@@ -1,0 +1,219 @@
+Folder PATH listing for volume OS
+Volume serial number is 28D9-ED81
+C:.
+|   1.csv
+|   action_plan.py
+|   action_plan_rm.py
+|   Action_plan_tgsrtc.py
+|   admin.py
+|   app.py
+|   app_ui_admin.py
+|   app_ui_dm.py
+|   auth.py
+|   backend_admin.py
+|   backend_dm.py
+|   build_faiss_index.py
+|   calender.csv
+|   config.json
+|   create_rag_documents.py
+|   db_config.py
+|   depot_dashboard_dm.py
+|   depot_dashboard_rm.py
+|   depot_list.py
+|   depot_UI.py
+|   driver_dashboard_DM.py
+|   driver_dashboard_logo.png
+|   driver_dashboard_RM.py
+|   driver_depot_dashboard_ui.py
+|   edit_sheet.py
+|   eight_ratios_DM.py
+|   eight_ratios_RM.py
+|   eight_ratios_tgsrtc.py
+|   Etl_main.py
+|   faiss_index.bin
+|   FolderStructure.txt
+|   forecast.py
+|   health.csv
+|   Input_Data_DM.py
+|   Input_Data_RM.py
+|   Input_Data_tgsrtc.py
+|   insert.py
+|   kms_hrs.py
+|   login.py
+|   LOGO.png
+|   main.py
+|   metadata.json
+|   models.py
+|   operational_data.py
+|   pending.py
+|   pyproject.toml
+|   Ratios_DM.py
+|   Ratios_RM.py
+|   Ratios_tgsrtc.py
+|   README.md
+|   retriever.py
+|   SERVICEMASTER_HCU.csv
+|   steering_hrs.csv
+|   str_hrs.py
+|   train_kms_hrs.py
+|   upload_tables.py
+|   utils.py
+|   uv.lock
+|   
++---.streamlit
++---data
+|   +---archive
+|   |   \---inbound_daily
+|   +---cache
+|   |       weather_daily_by_depot_2023_2025.parquet
+|   |       
+|   +---features
+|   |       ops_daily_features.parquet
+|   |       
+|   +---inbound_daily
+|   |       ops_daily_2026-01-19.csv
+|   |       ops_daily_2026-01-20.csv
+|   |       ops_daily_service_2026-01-19.csv
+|   |       
+|   +---logs
+|   |       ingest_errors.csv
+|   |       
+|   +---master
+|   |       depot_master.csv
+|   |       holiday_calendar.csv
+|   |       service_master.csv
+|   |       telugu_calendar.csv
+|   |       
+|   +---processed
+|   |       ops_daily_gold.parquet
+|   |       ops_daily_service_gold.parquet
+|   |       
+|   \---raw
++---dynamic_scheduling_master
+|   |   .gitignore
+|   |   .python-version
+|   |   1.csv
+|   |   app.py
+|   |   main.py
+|   |   pyproject.toml
+|   |   README.md
+|   |   uv.lock
+|   |   
+|   +---data
+|   |   +---archive
+|   |   |   \---inbound_daily
+|   |   +---cache
+|   |   |       weather_daily_by_depot_2023_2025.parquet
+|   |   |       
+|   |   +---features
+|   |   |       ops_daily_features.parquet
+|   |   |       
+|   |   +---inbound_daily
+|   |   |       ops_daily_2026-01-19.csv
+|   |   |       ops_daily_2026-01-20.csv
+|   |   |       ops_daily_service_2026-01-19.csv
+|   |   |       
+|   |   +---logs
+|   |   |       ingest_errors.csv
+|   |   |       
+|   |   +---master
+|   |   |       depot_master.csv
+|   |   |       holiday_calendar.csv
+|   |   |       service_master.csv
+|   |   |       telugu_calendar.csv
+|   |   |       
+|   |   +---processed
+|   |   |       ops_daily_gold.parquet
+|   |   |       ops_daily_service_gold.parquet
+|   |   |       
+|   |   \---raw
+|   +---model
+|   |   \---xgb_v1
+|   |           config.yaml
+|   |           features.json
+|   |           metrics_overall.json
+|   |           metrics_per_depot.csv
+|   |           predictions_test.parquet
+|   |           xgb_model.joblib
+|   |           
+|   +---notebooks
+|   |       data_pipeline.ipynb
+|   |       demand_prediction.ipynb
+|   |       ops_dashboard.ipynb
+|   |       roughbook.ipynb
+|   |       supply_scheduling.ipynb
+|   |       
+|   +---output
+|   |   +---dynamic_schedule
+|   |   |   \---2026-01-21
+|   |   |           epk_consolidated_schedule_2026-01-21.xlsx
+|   |   |           epk_consolidated_summary_2026-01-21.json
+|   |   |           epk_schedule_WARANGAL-I_2026-01-21.xlsx
+|   |   |           epk_summary_WARANGAL-I_2026-01-21.json
+|   |   |           
+|   |   +---evaluations
+|   |   |       evaluation_history.csv
+|   |   |       metrics_overall.json
+|   |   |       metrics_per_depot.csv
+|   |   |       test_predictions.parquet
+|   |   |       
+|   |   \---predictions
+|   |           daily_predictions.parquet
+|   |           
+|   +---src
+|   |   \---dynamic_scheduling
+|   |           data_pipeline.py
+|   |           demand_prediction.py
+|   |           ops_dashboard.py
+|   |           supply_scheduling.py
+|   |           __init__.py
+|   |           
+|   +---tests
+|   |       conftest.py
+|   |       test_app.py
+|   |       test_data_pipeline.py
+|   |       test_demand_prediction.py
+|   |       test_supply_scheduling.py
+|   |       
+|   \---__pycache__
+|           app.cpython-312.pyc
+|           
++---model
+|   \---xgb_v1
++---output
+|   +---evaluations
+|   \---predictions
+\---__pycache__
+        action_plan.cpython-312.pyc
+        action_plan_rm.cpython-312.pyc
+        Action_plan_tgsrtc.cpython-312.pyc
+        admin.cpython-312.pyc
+        auth.cpython-312.pyc
+        db_config.cpython-312.pyc
+        depot_dashboard_dm.cpython-312.pyc
+        depot_dashboard_rm.cpython-312.pyc
+        depot_list.cpython-312.pyc
+        depot_UI.cpython-312.pyc
+        driver_dashboard_DM.cpython-312.pyc
+        driver_dashboard_RM.cpython-312.pyc
+        driver_depot_dashboard_ui.cpython-312.pyc
+        edit_sheet.cpython-312.pyc
+        eight_ratios_DM.cpython-312.pyc
+        eight_ratios_RM.cpython-312.pyc
+        eight_ratios_tgsrtc.cpython-312.pyc
+        Etl_main.cpython-312.pyc
+        forecast.cpython-312.pyc
+        Input_Data_DM.cpython-312.pyc
+        Input_Data_RM.cpython-312.pyc
+        Input_Data_tgsrtc.cpython-312.pyc
+        insert.cpython-312.pyc
+        kms_hrs.cpython-312.pyc
+        models.cpython-312.pyc
+        pending.cpython-312.pyc
+        Ratios_DM.cpython-312.pyc
+        Ratios_RM.cpython-312.pyc
+        Ratios_tgsrtc.cpython-312.pyc
+        str_hrs.cpython-312.pyc
+        train_kms_hrs.cpython-312.pyc
+        utils.cpython-312.pyc
+        
